@@ -1,0 +1,74 @@
+{
+  "id": "doubt-customer",
+  "title": "说服怀疑型客户",
+  "description": "客户王总对保险持怀疑态度，练习如何倾听、建立信任并完成推荐。",
+  "estimatedMinutes": 5,
+  "videoBasePath": "/videos/doubt-customer/",
+  "startNodeId": "opening",
+  "nodes": [
+    {
+      "id": "opening",
+      "title": "开场",
+      "videoFile": "opening.mp4",
+      "customerLine": "保险？我朋友买了医疗险，住院了也没赔到多少钱",
+      "nextNodeId": "doubt"
+    },
+    {
+      "id": "doubt",
+      "title": "客户质疑",
+      "videoFile": "doubt.mp4",
+      "customerLine": "你们这些卖保险的，嘴上说得好听，理赔的时候拖拖拉拉",
+      "choices": [
+        { "id": "A", "text": "先听听王总朋友的经历", "to": "listen" },
+        { "id": "B", "text": "直接解释理赔流程", "to": "explain" }
+      ]
+    },
+    {
+      "id": "listen",
+      "title": "倾听",
+      "videoFile": "listen.mp4",
+      "customerLine": "其实也不是我朋友，是我一个亲戚...他当时住院花了不少钱",
+      "feedback": "先倾听是对的，客户开始说出真实情况了",
+      "nextNodeId": "trust"
+    },
+    {
+      "id": "explain",
+      "title": "解释",
+      "videoFile": "explain.mp4",
+      "customerLine": "你说的这些条款太复杂了，我听不懂",
+      "feedback": "过早解释产品细节，客户反而更困惑了",
+      "nextNodeId": "trust"
+    },
+    {
+      "id": "trust",
+      "title": "建立信任",
+      "videoFile": "trust.mp4",
+      "customerLine": "你这么一说，我确实要考虑一下保障的问题",
+      "choices": [
+        { "id": "A", "text": "推荐医疗险方案", "to": "recommend" },
+        { "id": "B", "text": "继续了解需求", "to": "more_needs" }
+      ]
+    },
+    {
+      "id": "recommend",
+      "title": "推荐方案",
+      "videoFile": "recommend.mp4",
+      "customerLine": "嗯...你说的有道理，我再考虑一下吧",
+      "nextNodeId": "close"
+    },
+    {
+      "id": "more_needs",
+      "title": "深入了解",
+      "videoFile": "more_needs.mp4",
+      "customerLine": "其实我还担心老了以后的医疗问题，还有孩子的教育",
+      "nextNodeId": "close"
+    },
+    {
+      "id": "close",
+      "title": "成交结束",
+      "videoFile": "close.mp4",
+      "customerLine": "好吧，你帮我做一份计划书吧",
+      "isEnding": true
+    }
+  ]
+}
